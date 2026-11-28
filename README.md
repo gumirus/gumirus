@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=10">
-    <img src="./light.svg?v=10" alt="Ruslan Gumirov — Frontend / Fullstack developer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=11">
+    <img src="./light.svg?v=11" alt="Ruslan Gumirov — Frontend / Fullstack developer" width="100%">
   </picture>
 </p>
 
