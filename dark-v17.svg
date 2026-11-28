@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img"
+     aria-label="Ruslan Gumirov — Frontend Developer">
+  <title>Ruslan Gumirov — profile banner</title>
+  <defs>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/><stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#10B981"/>
+      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8FAFC"/><stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+      <animate attributeName="x1" values="-0.3;0.2;-0.3" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.7;1.2;0.7" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="asciiGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#10B981"/>
+      <animate attributeName="x1" values="-0.4;0.4;-0.4" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.6;1.4;0.6" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="0;0.5;0" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="1;0.4;1" dur="13s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="bgBlue" cx="0.18" cy="0.12" r="0.75">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgPurple" cx="0.86" cy="0.86" r="0.8">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgEmerald" cx="0.5" cy="1.0" r="0.6">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1.2" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-0.2;2" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="glossGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentAnim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#22D3EE;#10B981;#7C3AED" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#10B981;#7C3AED;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#7C3AED;#22D3EE;#10B981" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+      <animate attributeName="x1" values="-0.6;0.6;-0.6" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="noise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <clipPath id="card"><rect x="0" y="0" width="1180" height="610" rx="28"/></clipPath>
+    <clipPath id="leftClip"><rect x="34" y="34" width="402" height="542" rx="20"/></clipPath>
+    <clipPath id="asciiClip"><rect x="44" y="64" width="382" height="462"/></clipPath>
+    <mask id="fadeBottom">
+      <rect x="34" y="34" width="402" height="542" fill="url(#fadeGradM)"/>
+    </mask>
+    <linearGradient id="fadeGradM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.9" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <clipPath id="roleClip0"><rect x="482" y="186" width="0" height="40"><animate attributeName="width" values="0;0;300;300" keyTimes="0;0.01;0.13;1" dur="16.0s" begin="0.00s" repeatCount="indefinite"/></rect></clipPath><clipPath id="roleClip1"><rect x="482" y="186" width="0" height="40"><animate attributeName="width" values="0;0;300;300" keyTimes="0;0.01;0.13;1" dur="16.0s" begin="4.00s" repeatCount="indefinite"/></rect></clipPath><clipPath id="roleClip2"><rect x="482" y="186" width="0" height="40"><animate attributeName="width" values="0;0;300;300" keyTimes="0;0.01;0.13;1" dur="16.0s" begin="8.00s" repeatCount="indefinite"/></rect></clipPath><clipPath id="roleClip3"><rect x="482" y="186" width="0" height="40"><animate attributeName="width" values="0;0;300;300" keyTimes="0;0.01;0.13;1" dur="16.0s" begin="12.00s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <style>
+    .aa { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+           font-size: 11.4px; font-weight: 400; letter-spacing: 0.1px; white-space: pre; }
+    .role { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+             font-size: 15px; font-weight: 600; letter-spacing: 0.3px; }
+    .chrome { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px;
+               letter-spacing: 0.2px; }
+    .lbl { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 9.5px;
+            letter-spacing: 1.4px; }
+    .val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+            font-size: 12.5px; }
+    .emoji { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+              font-size: 12.5px; }
+    .metaEmoji { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+                  font-size: 12.5px; }
+    .metaRow { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+                font-size: 13.2px; letter-spacing: 0.1px; }
+    .pilltxt { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; }
+    .greet { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; letter-spacing: 0.4px; }
+    .name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+             font-size: 34px; font-weight: 700; letter-spacing: -0.6px; }
+    .cap { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 9px; letter-spacing: 2px; }
+    .pill:hover rect { stroke-opacity: 0.95; }
+    .pill:hover { transform-box: fill-box; transform-origin: center; }
+  </style>
+
+  <g clip-path="url(#card)">
+    <!-- фон -->
+    <rect x="0" y="0" width="1180" height="610" fill="#030712"/>
+    <g opacity="0.9">
+      <rect x="0" y="0" width="1180" height="610" fill="url(#bgBlue)"/>
+      <rect x="0" y="0" width="1180" height="610" fill="url(#bgPurple)"/>
+      <rect x="0" y="0" width="1180" height="610" fill="url(#bgEmerald)"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;6 -4;0 0" dur="18s" repeatCount="indefinite"/>
+    </g>
+    <rect x="0" y="0" width="1180" height="610" filter="url(#noise)" opacity="0.05"/>
+
+    <!-- левая панель: ASCII -->
+    <g>
+      <rect x="34" y="34" width="402" height="542" rx="20" fill="#0F172A" fill-opacity="0.55"/>
+      <rect x="34" y="34" width="402" height="542" rx="20" fill="none"
+            stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <rect x="34" y="34" width="402" height="42" rx="20" fill="#0B1221" fill-opacity="0.9"/>
+      <rect x="34" y="56" width="402" height="20" fill="#0B1221" fill-opacity="0.9"/>
+      <circle cx="58" cy="55" r="6" fill="#FF5F57"/>
+      <circle cx="77" cy="55" r="6" fill="#FEBC2E"/>
+      <circle cx="96" cy="55" r="6" fill="#28C840"/>
+      <text x="235" y="59" class="chrome" fill="#94A3B8"
+            text-anchor="middle">panteon — stack — zsh</text>
+      <rect x="34" y="76" width="402" height="1" fill="#FFFFFF"
+            fill-opacity="0.10"/>
+      <text x="58" y="98" class="cap" fill="#64748B">// ARCHITECTURE · ASCII</text>
+      <g clip-path="url(#asciiClip)" mask="url(#fadeBottom)">
+        <g filter="url(#glow)" fill="url(#asciiGrad)" opacity="0.95">
+          <animateTransform attributeName="transform" type="translate"
+            values="0 0;0 -7;0 0" dur="10s" repeatCount="indefinite"/>
+          <text x="64" y="162.0" class="aa" xml:space="preserve" opacity="1">      ╭──────────────────────────────╮<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.25s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.25s" fill="freeze"/></text><text x="64" y="175.0" class="aa" xml:space="preserve" opacity="1">      │  ~/panteon        git:(main) │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.34s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.34s" fill="freeze"/></text><text x="64" y="188.0" class="aa" xml:space="preserve" opacity="1">      ╰───────────────┬──────────────╯<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.42s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.42s" fill="freeze"/></text><text x="64" y="201.0" class="aa" xml:space="preserve" opacity="1">                      │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.51s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.51s" fill="freeze"/></text><text x="64" y="214.0" class="aa" xml:space="preserve" opacity="1">        ╭─────────────┴─────────────╮<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.59s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.59s" fill="freeze"/></text><text x="64" y="227.0" class="aa" xml:space="preserve" opacity="1">        │      WEB   ·  :8080       │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.68s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.68s" fill="freeze"/></text><text x="64" y="240.0" class="aa" xml:space="preserve" opacity="1">        │   react 19 · vite · pwa   │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.76s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.76s" fill="freeze"/></text><text x="64" y="253.0" class="aa" xml:space="preserve" opacity="1">        ╰─────────────┬─────────────╯<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.85s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.85s" fill="freeze"/></text><text x="64" y="266.0" class="aa" xml:space="preserve" opacity="1">                      │  fetch / json<animate attributeName="opacity" values="0;1" dur="0.34s" begin="0.93s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="0.93s" fill="freeze"/></text><text x="64" y="279.0" class="aa" xml:space="preserve" opacity="1">        ╭─────────────┴─────────────╮<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.02s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.02s" fill="freeze"/></text><text x="64" y="292.0" class="aa" xml:space="preserve" opacity="1">        │      API   ·  :8000       │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.10s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.10s" fill="freeze"/></text><text x="64" y="305.0" class="aa" xml:space="preserve" opacity="1">        │   python · stdlib · rest  │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.19s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.19s" fill="freeze"/></text><text x="64" y="318.0" class="aa" xml:space="preserve" opacity="1">        ╰─────────────┬─────────────╯<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.27s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.27s" fill="freeze"/></text><text x="64" y="331.0" class="aa" xml:space="preserve" opacity="1">                      │  sql<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.35s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.35s" fill="freeze"/></text><text x="64" y="344.0" class="aa" xml:space="preserve" opacity="1">        ╭─────────────┴─────────────╮<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.44s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.44s" fill="freeze"/></text><text x="64" y="357.0" class="aa" xml:space="preserve" opacity="1">        │      DB    ·  postgres    │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.53s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.53s" fill="freeze"/></text><text x="64" y="370.0" class="aa" xml:space="preserve" opacity="1">        │   vault · memory · fts    │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.61s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.61s" fill="freeze"/></text><text x="64" y="383.0" class="aa" xml:space="preserve" opacity="1">        ╰─────────────┬─────────────╯<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.70s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.70s" fill="freeze"/></text><text x="64" y="396.0" class="aa" xml:space="preserve" opacity="1">                      │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.78s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.78s" fill="freeze"/></text><text x="64" y="409.0" class="aa" xml:space="preserve" opacity="1">        ╭─────────────┴─────────────╮<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.87s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.87s" fill="freeze"/></text><text x="64" y="422.0" class="aa" xml:space="preserve" opacity="1">        │   AI AGENT LOOP           │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="1.95s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="1.95s" fill="freeze"/></text><text x="64" y="435.0" class="aa" xml:space="preserve" opacity="1">        │   think → act → observe   │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="2.04s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="2.04s" fill="freeze"/></text><text x="64" y="448.0" class="aa" xml:space="preserve" opacity="1">        ╰─────────────┬─────────────╯<animate attributeName="opacity" values="0;1" dur="0.34s" begin="2.12s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="2.12s" fill="freeze"/></text><text x="64" y="461.0" class="aa" xml:space="preserve" opacity="1">                      │<animate attributeName="opacity" values="0;1" dur="0.34s" begin="2.21s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 5;0 0" dur="0.34s" begin="2.21s" fill="freeze"/></text>
+        </g>
+        <rect x="44" y="64" width="378" height="3" fill="url(#scanGrad)" opacity="0.75">
+          <animate attributeName="y" values="110;480" dur="6.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <text x="58" y="518" class="chrome" fill="#22D3EE">$ pnpm dev</text>
+      <rect x="124" y="507" width="6" height="13" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.1s"
+                 repeatCount="indefinite"/>
+      </rect>
+      <text x="58" y="554" class="cap" fill="#64748B">STATUS · BUILDING IN PUBLIC</text>
+    </g>
+
+    <!-- правая панель: терминал -->
+    
+      <rect x="458" y="34" width="688" height="542" rx="20" fill="#0F172A" fill-opacity="0.78"/>
+      <rect x="458" y="34" width="688" height="42" rx="20" fill="#0B1221" fill-opacity="0.9"/>
+      <rect x="458" y="56" width="688" height="20" fill="#0B1221" fill-opacity="0.9"/>
+      <circle cx="482" cy="55" r="6" fill="#FF5F57"/>
+      <circle cx="501" cy="55" r="6" fill="#FEBC2E"/>
+      <circle cx="520" cy="55" r="6" fill="#28C840"/>
+      <text x="802" y="59" class="chrome" fill="#94A3B8"
+            text-anchor="middle">ruslan@github — ~/profile — zsh</text>
+      <rect x="458" y="76" width="688" height="1" fill="#FFFFFF"
+            fill-opacity="0.10"/>
+    
+    <rect x="458" y="34" width="688" height="542" rx="20" fill="none"
+          stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="458" y="34" width="688" height="542" rx="20" fill="none"
+          stroke="url(#borderGrad)" stroke-width="1.4"/>
+
+    <text x="482" y="138" class="greet" fill="#94A3B8">Hi 👋 I'm</text>
+    <text x="574" y="140" class="name" fill="url(#nameGrad)">Ruslan Gumirov</text>
+    <text x="482" y="166" class="cap" fill="#64748B">DEVELOPER · STUDENT · BUILDER</text>
+
+    <g clip-path="url(#roleClip0)" opacity="0"><text x="482" y="216" class="role" fill="url(#accentGrad)">$ Frontend Developer</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005;0.235;0.25;1" dur="16.0s" begin="0.00s" repeatCount="indefinite"/></g><rect x="482" y="201" width="2.2" height="20" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;0.01;0.02;0.03;0.235;0.25" dur="16.0s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="x" values="482;782" keyTimes="0;0.13" dur="16.0s" begin="0.00s" repeatCount="indefinite"/></rect><g clip-path="url(#roleClip1)" opacity="0"><text x="482" y="216" class="role" fill="url(#accentGrad)">$ Full Stack Developer</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005;0.235;0.25;1" dur="16.0s" begin="4.00s" repeatCount="indefinite"/></g><rect x="482" y="201" width="2.2" height="20" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;0.01;0.02;0.03;0.235;0.25" dur="16.0s" begin="4.00s" repeatCount="indefinite"/><animate attributeName="x" values="482;782" keyTimes="0;0.13" dur="16.0s" begin="4.00s" repeatCount="indefinite"/></rect><g clip-path="url(#roleClip2)" opacity="0"><text x="482" y="216" class="role" fill="url(#accentGrad)">$ React · TypeScript</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005;0.235;0.25;1" dur="16.0s" begin="8.00s" repeatCount="indefinite"/></g><rect x="482" y="201" width="2.2" height="20" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;0.01;0.02;0.03;0.235;0.25" dur="16.0s" begin="8.00s" repeatCount="indefinite"/><animate attributeName="x" values="482;782" keyTimes="0;0.13" dur="16.0s" begin="8.00s" repeatCount="indefinite"/></rect><g clip-path="url(#roleClip3)" opacity="0"><text x="482" y="216" class="role" fill="url(#accentGrad)">$ AI Engineering, in progress</text><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.005;0.235;0.25;1" dur="16.0s" begin="12.00s" repeatCount="indefinite"/></g><rect x="482" y="201" width="2.2" height="20" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;0" keyTimes="0;0.01;0.02;0.03;0.235;0.25" dur="16.0s" begin="12.00s" repeatCount="indefinite"/><animate attributeName="x" values="482;782" keyTimes="0;0.13" dur="16.0s" begin="12.00s" repeatCount="indefinite"/></rect>
+    <g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.45s" begin="1.10s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 0" dur="0.45s" begin="1.10s" fill="freeze"/><text x="482" y="262" class="metaEmoji">📍</text><text x="508" y="262" class="metaRow"><tspan fill="#7C3AED">Location</tspan><tspan x="638" fill="#F8FAFC">Russia · UTC+5</tspan></text></g><g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.45s" begin="1.38s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 0" dur="0.45s" begin="1.38s" fill="freeze"/><text x="482" y="288" class="metaEmoji">🎓</text><text x="508" y="288" class="metaRow"><tspan fill="#22D3EE">Education</tspan><tspan x="638" fill="#F8FAFC">School 21 · Synergy University</tspan></text></g><g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.45s" begin="1.66s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 0" dur="0.45s" begin="1.66s" fill="freeze"/><text x="482" y="314" class="metaEmoji">⚡</text><text x="508" y="314" class="metaRow"><tspan fill="#10B981">Focus</tspan><tspan x="638" fill="#F8FAFC">Frontend / Fullstack · AI engineering</tspan></text></g><g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.45s" begin="1.94s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 0" dur="0.45s" begin="1.94s" fill="freeze"/><text x="482" y="340" class="metaEmoji">💼</text><text x="508" y="340" class="metaRow"><tspan fill="#7C3AED">Portfolio</tspan><tspan x="638" fill="#F8FAFC">gumirus.github.io/about_me</tspan></text></g><g opacity="1"><animate attributeName="opacity" values="0;1" dur="0.45s" begin="2.22s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 0" dur="0.45s" begin="2.22s" fill="freeze"/><text x="482" y="366" class="metaEmoji">📧</text><text x="508" y="366" class="metaRow"><tspan fill="#22D3EE">Email</tspan><tspan x="638" fill="#F8FAFC">gumirus29@gmail.com</tspan></text></g>
+
+    <text x="482" y="390" class="cap" fill="#64748B">STACK</text>
+    <g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.00s" fill="freeze"/><rect x="482.0" y="402" rx="13" width="63.0" height="26" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/><rect x="483.0" y="403" rx="13" width="61.0" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="482.0" y="402" rx="13" width="63.0" height="26" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.00s" repeatCount="indefinite"/></rect><text x="513.5" y="419.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">React</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.06s" fill="freeze"/><rect x="551.0" y="402" rx="13" width="102.0" height="26" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1"/><rect x="552.0" y="403" rx="13" width="100.0" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="551.0" y="402" rx="13" width="102.0" height="26" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.06s" repeatCount="indefinite"/></rect><text x="602.0" y="419.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">TypeScript</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.12s" fill="freeze"/><rect x="659.0" y="402" rx="13" width="102.0" height="26" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/><rect x="660.0" y="403" rx="13" width="100.0" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="659.0" y="402" rx="13" width="102.0" height="26" fill="none" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.12s" repeatCount="indefinite"/></rect><text x="710.0" y="419.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">JavaScript</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.18s" fill="freeze"/><rect x="767.0" y="402" rx="13" width="78.6" height="26" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/><rect x="768.0" y="403" rx="13" width="76.6" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="767.0" y="402" rx="13" width="78.6" height="26" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.18s" repeatCount="indefinite"/></rect><text x="806.3" y="419.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Next.js</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.24s" fill="freeze"/><rect x="851.6" y="402" rx="13" width="70.8" height="26" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1"/><rect x="852.6" y="403" rx="13" width="68.8" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="851.6" y="402" rx="13" width="70.8" height="26" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.24s" repeatCount="indefinite"/></rect><text x="887.0" y="419.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Python</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.36s" fill="freeze"/><rect x="482.0" y="430" rx="13" width="78.6" height="26" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/><rect x="483.0" y="431" rx="13" width="76.6" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="482.0" y="430" rx="13" width="78.6" height="26" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.36s" repeatCount="indefinite"/></rect><text x="521.3" y="447.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Node.js</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.42s" fill="freeze"/><rect x="566.6" y="430" rx="13" width="102.0" height="26" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1"/><rect x="567.6" y="431" rx="13" width="100.0" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="566.6" y="430" rx="13" width="102.0" height="26" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.42s" repeatCount="indefinite"/></rect><text x="617.6" y="447.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">PostgreSQL</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.48s" fill="freeze"/><rect x="674.6" y="430" rx="13" width="70.8" height="26" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/><rect x="675.6" y="431" rx="13" width="68.8" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="674.6" y="430" rx="13" width="70.8" height="26" fill="none" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.48s" repeatCount="indefinite"/></rect><text x="710.0" y="447.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Docker</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.54s" fill="freeze"/><rect x="751.4" y="430" rx="13" width="47.4" height="26" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/><rect x="752.4" y="431" rx="13" width="45.4" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="751.4" y="430" rx="13" width="47.4" height="26" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.54s" repeatCount="indefinite"/></rect><text x="775.1" y="447.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Git</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.60s" fill="freeze"/><rect x="804.8" y="430" rx="13" width="63.0" height="26" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1"/><rect x="805.8" y="431" rx="13" width="61.0" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="804.8" y="430" rx="13" width="63.0" height="26" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.60s" repeatCount="indefinite"/></rect><text x="836.3" y="447.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Linux</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.72s" fill="freeze"/><rect x="482.0" y="458" rx="13" width="47.4" height="26" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/><rect x="483.0" y="459" rx="13" width="45.4" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="482.0" y="458" rx="13" width="47.4" height="26" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.72s" repeatCount="indefinite"/></rect><text x="505.7" y="475.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Vue</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.78s" fill="freeze"/><rect x="535.4" y="458" rx="13" width="47.4" height="26" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1"/><rect x="536.4" y="459" rx="13" width="45.4" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="535.4" y="458" rx="13" width="47.4" height="26" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.78s" repeatCount="indefinite"/></rect><text x="559.1" y="475.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">PHP</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.84s" fill="freeze"/><rect x="588.8" y="458" rx="13" width="39.6" height="26" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/><rect x="589.8" y="459" rx="13" width="37.6" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="588.8" y="458" rx="13" width="39.6" height="26" fill="none" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.84s" repeatCount="indefinite"/></rect><text x="608.6" y="475.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">C#</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.90s" fill="freeze"/><rect x="634.4" y="458" rx="13" width="55.2" height="26" fill="#22D3EE" fill-opacity="0.15" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1"/><rect x="635.4" y="459" rx="13" width="53.2" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="634.4" y="458" rx="13" width="55.2" height="26" fill="none" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.90s" repeatCount="indefinite"/></rect><text x="662.0" y="475.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">Bash</text></g><g class="pill" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.96s" fill="freeze"/><rect x="695.6" y="458" rx="13" width="47.4" height="26" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-opacity="0.6" stroke-width="1"/><rect x="696.6" y="459" rx="13" width="45.4" height="10" fill="url(#glossGrad)" opacity="0.45"/><rect x="695.6" y="458" rx="13" width="47.4" height="26" fill="none" stroke="#7C3AED" stroke-opacity="0.3" stroke-width="1.4"><animate attributeName="stroke-opacity" values="0.18;0.8;0.18" dur="4.5s" begin="1.96s" repeatCount="indefinite"/></rect><text x="719.3" y="475.5" class="pilltxt" fill="#E2E8F0" text-anchor="middle">SQL</text></g>
+
+    <g transform="translate(482,534)" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.60s" fill="freeze"/><circle cx="12" cy="12" r="15" fill="#0B1220" fill-opacity="0.5" stroke="#22D3EE" stroke-opacity="0.9" stroke-width="1.4" filter="url(#glow)"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.6s" begin="2.60s" repeatCount="indefinite"/></circle><g transform="translate(4.6,4.4) scale(0.62)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .4052.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#22D3EE"/></g></g><g transform="translate(534,534)" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.72s" fill="freeze"/><circle cx="12" cy="12" r="15" fill="#0B1220" fill-opacity="0.5" stroke="#22D3EE" stroke-opacity="0.9" stroke-width="1.4" filter="url(#glow)"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.6s" begin="2.72s" repeatCount="indefinite"/></circle><rect x="5.5" y="7.5" width="13" height="9" rx="2" fill="none" stroke="#22D3EE" stroke-width="1.3"/><path d="M6 8.5l6 4.2 6-4.2" fill="none" stroke="#22D3EE" stroke-width="1.3" stroke-linecap="round"/></g><g transform="translate(586,534)" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.84s" fill="freeze"/><circle cx="12" cy="12" r="15" fill="#0B1220" fill-opacity="0.5" stroke="#22D3EE" stroke-opacity="0.9" stroke-width="1.4" filter="url(#glow)"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.6s" begin="2.84s" repeatCount="indefinite"/></circle><path d="M18.5 6.5l-13 5.1 3.9 1.3 1.5 4.6 2.2-2.4 3.2 2.4z" fill="none" stroke="#22D3EE" stroke-width="1.25" stroke-linejoin="round"/></g><g transform="translate(638,534)" opacity="1"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="2.96s" fill="freeze"/><circle cx="12" cy="12" r="15" fill="#0B1220" fill-opacity="0.5" stroke="#22D3EE" stroke-opacity="0.9" stroke-width="1.4" filter="url(#glow)"><animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.6s" begin="2.96s" repeatCount="indefinite"/></circle><circle cx="12" cy="12" r="6.4" fill="none" stroke="#22D3EE" stroke-width="1.3"/><path d="M5.6 12h12.8M12 5.6c2 1.9 2 10.9 0 12.8M12 5.6c-2 1.9-2 10.9 0 12.8" fill="none" stroke="#22D3EE" stroke-width="1.1"/></g>
+    <text x="482" y="508" class="cap" fill="#64748B">CONNECT</text>
+
+    <!-- блик по стеклу и частицы -->
+    <rect x="0" y="0" width="1180" height="610" fill="url(#sheen)" opacity="0.5"/>
+    <g filter="url(#softGlow)"><circle cx="120" cy="90" r="1.0" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.18;0" dur="7.5s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="10.5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="300" cy="150" r="1.6" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="9s" begin="0.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -18;0 0" dur="12s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="60" cy="430" r="2.2" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.32;0" dur="11s" begin="1.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="14s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="352" cy="500" r="1.0" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.39;0" dur="8s" begin="1.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="11s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="200" cy="380" r="1.6" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.18;0" dur="10s" begin="2.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -20;0 0" dur="13s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="500" cy="60" r="2.2" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="12s" begin="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -26;0 0" dur="15s" begin="2.0s" repeatCount="indefinite"/></circle><circle cx="700" cy="120" r="1.0" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.32;0" dur="9s" begin="3.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -19;0 0" dur="12s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="980" cy="90" r="1.6" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.39;0" dur="13s" begin="4.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -24;0 0" dur="16s" begin="2.8s" repeatCount="indefinite"/></circle><circle cx="1120" cy="300" r="2.2" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.18;0" dur="10s" begin="4.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -17;0 0" dur="13s" begin="3.2s" repeatCount="indefinite"/></circle><circle cx="860" cy="540" r="1.0" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="11s" begin="5.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -21;0 0" dur="14s" begin="3.6s" repeatCount="indefinite"/></circle><circle cx="640" cy="560" r="1.6" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.32;0" dur="8s" begin="6.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -15;0 0" dur="11s" begin="4.0s" repeatCount="indefinite"/></circle><circle cx="1040" cy="470" r="2.2" fill="#22D3EE" opacity="0"><animate attributeName="opacity" values="0;0.39;0" dur="12s" begin="6.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -23;0 0" dur="15s" begin="4.4s" repeatCount="indefinite"/></circle></g>
+
+    <!-- рамка карточки -->
+    <rect x="1" y="1" width="1178" height="608" rx="27" fill="none"
+          stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <rect x="1" y="1" width="1178" height="608" rx="27" fill="none"
+          stroke="url(#accentAnim)" stroke-width="1.6" stroke-opacity="0.6" filter="url(#softGlow)">
+      <animate attributeName="stroke-opacity" values="0.35;0.75;0.35" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1" y="1" width="1178" height="608" rx="27" fill="none"
+          stroke="url(#shimmerGrad)" stroke-width="2.4" pathLength="1"
+          stroke-dasharray="0.16 0.84" stroke-linecap="round" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" values="1;0" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
