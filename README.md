@@ -1,17 +1,8 @@
-<!-- <h1 align="center">Hi there, I'm <a href="https://gumirus.github.io/about_me/" target="_blank">Ruslan Gumirov</a>
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1> -->
-
-<h1 align="center">Привет, я <a href="https://gumirus.github.io/about_me/" target="_blank">Руслан Гумиров</a> 👋</h1>
-
 <p align="center">
-  <b>Начинающий Frontend / Fullstack-разработчик</b><br>
-  Учусь, строю проекты и готовлюсь к первой стажировке
-</p>
-
-<p align="center">
-  <a href="https://gumirus.github.io/about_me/"><img src="https://img.shields.io/badge/Сайт-about__me-181717?style=for-the-badge&logo=githubpages&logoColor=white" alt="Сайт"></a>
-  <a href="https://t.me/Ruslan_Rascheed"><img src="https://img.shields.io/badge/Telegram-написать-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="mailto:gumirus29@gmail.com"><img src="https://img.shields.io/badge/Email-gumirus29-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+    <img src="./light.svg" alt="Ruslan Gumirov — Frontend / Fullstack developer" width="100%">
+  </picture>
 </p>
 
 Студент **Synergy University** (09.02.07 «Информационные системы и программирование»), параллельно учусь в **School 21 (Сбер)** и **The Rolling Scopes School**. Пишу на **JavaScript / TypeScript**, делаю интерфейсы на **React**, работаю с REST API.
