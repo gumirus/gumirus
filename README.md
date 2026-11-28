@@ -5,6 +5,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/gumirus"><img src="https://img.shields.io/badge/GitHub-030712?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"></a>
+  <a href="https://t.me/Ruslan_Rascheed"><img src="https://img.shields.io/badge/Telegram-030712?style=for-the-badge&logo=telegram&logoColor=22D3EE" alt="Telegram"></a>
+  <a href="https://gumirus.github.io/about_me/"><img src="https://img.shields.io/badge/Website-030712?style=for-the-badge&logo=safari&logoColor=22D3EE" alt="Сайт"></a>
+  <a href="mailto:gumirus29@gmail.com"><img src="https://img.shields.io/badge/Email-030712?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Почта"></a>
+</p>
+
 Студент **Synergy University** (09.02.07 «Информационные системы и программирование»), параллельно учусь в **School 21 (Сбер)** и **The Rolling Scopes School**. Пишу на **JavaScript / TypeScript**, делаю интерфейсы на **React**, работаю с REST API.
 
 🎯 **Ищу стажировку или Junior-позицию:** Frontend / Fullstack. Также рассматриваю QA (тестирование) и вёрстку.

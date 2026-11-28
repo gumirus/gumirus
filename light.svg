@@ -143,11 +143,13 @@
       <rect x="458" y="34" width="688" height="542" rx="20" fill="#F8FAFC" fill-opacity="0.78"/>
       <rect x="458" y="34" width="688" height="42" rx="20" fill="#EEF2F7" fill-opacity="0.9"/>
       <rect x="458" y="56" width="688" height="20" fill="#EEF2F7" fill-opacity="0.9"/>
-      <circle cx="482" cy="55" r="5" fill="#2563EB" opacity="0.9"/>
-      <circle cx="499" cy="55" r="5" fill="#06B6D4" opacity="0.9"/>
-      <circle cx="516" cy="55" r="5" fill="#10B981" opacity="0.9"/>
-      <text x="540" y="59" class="chrome" fill="#475569">ruslan@github — ~/profile</text>
-      <text x="1124" y="59" class="chrome" fill="#64748B" text-anchor="end">zsh</text>
+      <circle cx="482" cy="55" r="6" fill="#FF5F57"/>
+      <circle cx="501" cy="55" r="6" fill="#FEBC2E"/>
+      <circle cx="520" cy="55" r="6" fill="#28C840"/>
+      <text x="802" y="59" class="chrome" fill="#475569"
+            text-anchor="middle">ruslan@github — ~/profile — zsh</text>
+      <rect x="458" y="76" width="688" height="1" fill="#0F172A"
+            fill-opacity="0.10"/>
     
     <rect x="458" y="34" width="688" height="542" rx="20" fill="none"
           stroke="#0F172A" stroke-opacity="0.10"/>
