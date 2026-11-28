@@ -47,6 +47,22 @@
       <stop offset="0.5" stop-color="#06B6D4" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="accentAnim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB;#06B6D4;#10B981;#2563EB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#10B981;#2563EB;#06B6D4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#2563EB;#06B6D4;#10B981" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06B6D4" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0.1"/>
+    </linearGradient>
     <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2563EB" stop-opacity="0"/>
       <stop offset="0.5" stop-color="#06B6D4" stop-opacity="0.75"/>
@@ -174,9 +190,16 @@
     <g filter="url(#softGlow)"><circle cx="120" cy="90" r="1.0" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.18;0" dur="7.5s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="10.5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="300" cy="150" r="1.6" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="9s" begin="0.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -18;0 0" dur="12s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="60" cy="430" r="2.2" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.32;0" dur="11s" begin="1.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -22;0 0" dur="14s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="352" cy="500" r="1.0" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.39;0" dur="8s" begin="1.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="11s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="200" cy="380" r="1.6" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.18;0" dur="10s" begin="2.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -20;0 0" dur="13s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="500" cy="60" r="2.2" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="12s" begin="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -26;0 0" dur="15s" begin="2.0s" repeatCount="indefinite"/></circle><circle cx="700" cy="120" r="1.0" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.32;0" dur="9s" begin="3.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -19;0 0" dur="12s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="980" cy="90" r="1.6" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.39;0" dur="13s" begin="4.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -24;0 0" dur="16s" begin="2.8s" repeatCount="indefinite"/></circle><circle cx="1120" cy="300" r="2.2" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.18;0" dur="10s" begin="4.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -17;0 0" dur="13s" begin="3.2s" repeatCount="indefinite"/></circle><circle cx="860" cy="540" r="1.0" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.25;0" dur="11s" begin="5.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -21;0 0" dur="14s" begin="3.6s" repeatCount="indefinite"/></circle><circle cx="640" cy="560" r="1.6" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.32;0" dur="8s" begin="6.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -15;0 0" dur="11s" begin="4.0s" repeatCount="indefinite"/></circle><circle cx="1040" cy="470" r="2.2" fill="#0EA5E9" opacity="0"><animate attributeName="opacity" values="0;0.39;0" dur="12s" begin="6.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -23;0 0" dur="15s" begin="4.4s" repeatCount="indefinite"/></circle></g>
 
     <!-- рамка карточки -->
-    <rect x="0.9" y="0.9" width="1178.2" height="608.2" rx="27.4" fill="none"
+    <rect x="1" y="1" width="1178" height="608" rx="27" fill="none"
           stroke="#0F172A" stroke-opacity="0.10"/>
-    <rect x="0.9" y="0.9" width="1178.2" height="608.2" rx="27.4" fill="none"
-          stroke="url(#borderGrad)" stroke-width="1.6"/>
+    <rect x="1" y="1" width="1178" height="608" rx="27" fill="none"
+          stroke="url(#accentAnim)" stroke-width="1.6" stroke-opacity="0.6" filter="url(#softGlow)">
+      <animate attributeName="stroke-opacity" values="0.35;0.75;0.35" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1" y="1" width="1178" height="608" rx="27" fill="none"
+          stroke="url(#shimmerGrad)" stroke-width="2.4" pathLength="1"
+          stroke-dasharray="0.16 0.84" stroke-linecap="round" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" values="1;0" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>
