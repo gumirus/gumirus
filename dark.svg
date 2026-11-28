@@ -105,7 +105,7 @@
 
   <style>
     .aa { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-           font-size: 11.4px; letter-spacing: 0.1px; white-space: pre; }
+           font-size: 11.4px; font-weight: 400; letter-spacing: 0.1px; white-space: pre; }
     .role { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
              font-size: 15px; font-weight: 600; letter-spacing: 0.3px; }
     .chrome { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px;
